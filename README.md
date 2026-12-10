@@ -7,7 +7,7 @@
   </p>
 
   <p align="center">
-    <i>"sakshirautela.jobs@gmail.com, 7456965264"</i> ☕✨
+    <b><i>"sakshirautela.jobs@gmail.com, 7456965264"</i> </b>
   </p>
    <p align="center">
     <i>"Turning caffeine into clean algorithms and data into delicious insights."</i> ☕✨
